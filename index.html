@@ -1,0 +1,246 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day My Love</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7, #ffdde1);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    text-align: center;
+    color: #5c0033;
+    overflow-x: hidden;
+}
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.container {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    font-size: 42px;
+    text-shadow: 0 0 10px #ff4d88;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #99004d;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+button {
+    background: #ff3385;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 0 15px #ff66a3;
+}
+
+button:hover {
+    background: #cc0066;
+}
+
+#proposalBox {
+    display: none;
+    margin-top: 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #800040;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Floating hearts */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: #ff4d88;
+    animation: floatUp 6s linear infinite;
+    font-size: 20px;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+
+<script>
+// Proposal reveal
+function showProposal() {
+    document.getElementById("proposalBox").style.display = "block";
+}
+
+// Days Counter
+function calculateDays() {
+    const startDate = new Date("February 13, 2025");
+    const today = new Date();
+    const diffTime = today - startDate;
+    const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+    document.getElementById("days").innerText =
+        diffDays + " beautiful days together ❤️";
+}
+
+// Floating hearts generator
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = Math.random() * 20 + 15 + "px";
+    heart.style.animationDuration = Math.random() * 3 + 3 + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => { heart.remove(); }, 6000);
+}
+
+setInterval(createHeart, 400);
+window.onload = calculateDays;
+</script>
+
+</head>
+
+<body>
+    <button onclick="playMusic()">💖 Play Our Song</button>
+
+<audio id="bgmusic" loop>
+
+    <source src="ouraudio.mp3" type="audio/mpeg">
+</audio>
+<script>
+function playMusic() {
+  document.getElementById("bgmusic").play();
+}
+</script>
+    
+<div class="container">
+
+<h1>💖 Happy Valentine’s Day My Ichaa 💖</h1>
+<p id="days"></p>
+
+<h2>🌹 Our Beginning</h2>
+<p>
+
+
+We celebrate this beautiful Valentine’s Day, I can’t help but look back on our journey and smile. It all started on February 10th, when you asked me to be yours. And even though I was filled with doubts and confusion in those few days, by the night of February 14th🥰 , I knew—we were meant to be. Our journey had so many special steps, like the first time we met on February 26th, in that Vogue 🫂 cafe. I still remember how magical it felt when I handed you that bouquet of flowers my heart ❤️‍🔥was bursting with happiness, but also a little nervous as we met for the first time after that big step.
+
+
+Since then, every moment has felt so blessed—from our evening shake dates  after college, to our small  🚌ksrtc & 🏍️ bike trips ,like when we went to the Bible Tower ☺️ and  Holy Mass🤍  on Sunday. Each moment with you feels like a gift—God truly is with us. When you told your family, and I told mine, and we both got their blessings, I felt an overwhelming sense of gratitude.
+
+On January 1st, 2026, when you came to my home, and later, on January 26th🤝, when we visited yours, every step we took was a new chapter. And now, on February 14th, we celebrate one year of love. I thank God every day for you—my best friend, my soulmate, my dream. You are more than I ever hoped for.🥰
+Thank you for being by my side, for guiding me, for filling every day with light. I look forward to all the years ahead, with you—a lifetime of love.
+Happy Valentine’s Day and happy one-year anniversary, my love. Forever yours,
+
+</p>
+
+<button onclick="showProposal()">💍 Click For A Surprise</button>
+
+<div id="proposalBox">
+Will you stay with me forever? 💖💍<br>
+Let’s write our lifetime love story together.
+</div>
+
+<p style="margin-top:50px;"><strong>Forever Yours,</strong><br>- Shingu ☺️</p>
+
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Our Memory</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#fbc2eb,#a6c1ee);
+    text-align:center;
+    color:#5c0033;
+}
+
+.container{
+    padding:50px 20px;
+}
+
+img{
+    width:80%;
+    max-width:500px;
+    border-radius:20px;
+    box-shadow:0 0 30px rgba(255,0,102,0.5);
+    margin-top:20px;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    background:#ff3385;
+    color:white;
+    font-size:16px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#cc0066;
+}
+</style>
+
+<script>
+function goBack(){
+    window.location.href = "index.html";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💑 Our Beautiful Memory 💑</h1>
+
+<p>This moment means everything to me… ❤️</p>
+
+<!-- Replace YOURPHOTO.jpg with your image file name -->
+<img src="ourphoto.jpg" alt="Our Photo">
+
+<p>
+From this smile, to forever together…  
+You are my greatest blessing. 💖
+</p>
+
+<button onclick="goBack()">⬅ Back to My Love</button>
+
+</div>
+
+</body>
+</html>
